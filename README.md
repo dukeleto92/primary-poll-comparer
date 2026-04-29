@@ -67,6 +67,28 @@ cycle,party,candidate,pollster,date,pct
 Replace or extend `polls.csv` with real data, then click **Load CSV…** in the
 sidebar (or reload the page if serving via HTTP).
 
+## Daily poll updates
+
+The repo includes a scraper that refreshes 2028 Democratic and Republican
+primary polling from Wikipedia's nationwide polling tables:
+
+```sh
+python3 scripts/update_polls.py --update-html
+```
+
+That command:
+
+- fetches the current 2028 election article from Wikipedia;
+- extracts the Democratic and Republican primary polling tables;
+- writes the normalized six-column rows to `raw/polls_2028.csv`;
+- writes source links to `raw/poll_sources_2028.csv`;
+- rebuilds `polls.csv` by replacing only the 2028 rows; and
+- refreshes the embedded fallback CSV in `index.html`.
+
+GitHub Actions runs the same command every day at 11:17 UTC via
+`.github/workflows/update-polls.yml`, then commits any changed data files.
+You can also trigger it manually from the Actions tab with **Run workflow**.
+
 ## Data sources
 
 The shipped `polls.csv` has ~19,000 real data rows:
@@ -93,6 +115,8 @@ Repos:
   averaging window to **1** to see the raw 538 average for historical cycles.
 - **2028 rows** are individual polls (pollster = firm name). The 30-day window is
   appropriate for these.
+- `raw/poll_sources_2028.csv` records the poll source URLs found during the
+  latest scraper run.
 - Some 2012 R and 2016 R candidates are missing from 538 very early in the cycle;
   that's genuine absence of tracked polling, not a tool bug.
 - 2012 D and 2020 R are omitted (uncontested incumbents).
@@ -121,4 +145,6 @@ and have no meaningful primary polling to compare against.)
 
 - `index.html` — the app. Single file, embedded data. Chart.js loaded from CDN.
 - `polls.csv` — source-of-truth data. Replace this.
+- `scripts/update_polls.py` — daily scraper and data rebuild tool.
+- `.github/workflows/update-polls.yml` — scheduled GitHub Actions refresh.
 - `README.md` — this file.
