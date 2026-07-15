@@ -69,44 +69,71 @@ sidebar (or reload the page if serving via HTTP).
 
 ## Daily poll updates
 
-The repo includes a scraper that refreshes 2028 Democratic and Republican
-primary polling from Wikipedia's nationwide polling tables:
+The repo includes a scraper that pulls **current** 2028 primary polls from the
+internet and can re-download **historical** FiveThirtyEight averages:
 
 ```sh
+# Live refresh of 2028 D/R nationwide polls + rebuild polls.csv + embed in HTML
 python3 scripts/update_polls.py --update-html
+
+# Also re-download historical 538 CSVs from GitHub, then rebuild everything
+python3 scripts/update_polls.py --fetch-historical --update-html
+
+# Offline: parse the checked-in raw wiki dumps only (no network)
+python3 scripts/update_polls.py --no-fetch --update-html
 ```
 
-That command:
+No third-party Python packages are required (stdlib only).
 
-- fetches the current 2028 election article from Wikipedia;
-- extracts the Democratic and Republican primary polling tables;
-- writes the normalized six-column rows to `raw/polls_2028.csv`;
-- writes source links to `raw/poll_sources_2028.csv`;
-- rebuilds `polls.csv` by replacing only the 2028 rows; and
-- refreshes the embedded fallback CSV in `index.html`.
+### What the scraper does
 
-GitHub Actions runs the same command every day at 11:17 UTC via
-`.github/workflows/update-polls.yml`, then commits any changed data files.
-You can also trigger it manually from the Actions tab with **Run workflow**.
+**Current (2028 D/R)** — Wikipedia nationwide opinion-polling pages:
+
+1. Fetches the dedicated pages
+   *Nationwide opinion polling for the 2028 Democratic/Republican Party
+   presidential primaries* (with a fallback to the older nested layout on the
+   main *2028 United States presidential election* article).
+2. Parses **all** individual-poll wikitables (year sections 2024 / 2025 / 2026+),
+   not just the most recent one.
+3. Normalizes candidate names, dates, and percentages into the six-column schema.
+4. Writes:
+   - `raw/polls_2028.csv` — normalized 2028 rows
+   - `raw/poll_sources_2028.csv` — pollster + source URL per survey
+   - `raw/wiki_2028_{D,R}_nationwide.wiki` — cached wikitext for offline re-runs
+5. Rebuilds `polls.csv` by combining historical averages + fresh 2028 rows.
+6. With `--update-html`, refreshes the embedded `DEFAULT_CSV` in `index.html`.
+
+**Historical (2000–2024)** — FiveThirtyEight open data on GitHub:
+
+- `--fetch-historical` downloads (or overwrites with `--force-historical`):
+  - `raw/pres_primary_avgs_1980-2016.csv`
+  - `raw/presidential_primary_averages_2024.csv`
+- Only **National** rows for contested cycles used by the app are kept
+  (2000 D/R, 2004 D, 2008 D/R, 2012 R, 2016 D/R, 2020 D, 2024 R).
+
+GitHub Actions runs `python scripts/update_polls.py --update-html` every day at
+11:17 UTC via `.github/workflows/update-polls.yml`, then commits any changed
+data files. Trigger it manually from the Actions tab with **Run workflow**.
 
 ## Data sources
 
 The shipped `polls.csv` has ~19,000 real data rows:
 
-| Cycle                | Source                                                                          | Type                |
-|----------------------|---------------------------------------------------------------------------------|---------------------|
-| 2000 D/R             | FiveThirtyEight, `pres_primary_avgs_1980-2016.csv` (National rows)              | Daily smoothed avg  |
-| 2004 D               | same as above                                                                   | Daily smoothed avg  |
-| 2008 D/R             | same as above                                                                   | Daily smoothed avg  |
-| 2012 R               | same as above                                                                   | Daily smoothed avg  |
-| 2016 D/R             | same as above                                                                   | Daily smoothed avg  |
-| 2020 D               | FiveThirtyEight, `polls/2024-averages/presidential_primary_averages_2024.csv`   | Daily smoothed avg  |
-| 2024 R               | same as above                                                                   | Daily smoothed avg  |
-| 2028 D/R             | Wikipedia, *2028 United States presidential election*, Nationwide polling tables | Individual polls    |
+| Cycle                | Source                                                                                         | Type                |
+|----------------------|------------------------------------------------------------------------------------------------|---------------------|
+| 2000 D/R             | FiveThirtyEight, `pres_primary_avgs_1980-2016.csv` (National rows)                             | Daily smoothed avg  |
+| 2004 D               | same as above                                                                                  | Daily smoothed avg  |
+| 2008 D/R             | same as above                                                                                  | Daily smoothed avg  |
+| 2012 R               | same as above                                                                                  | Daily smoothed avg  |
+| 2016 D/R             | same as above                                                                                  | Daily smoothed avg  |
+| 2020 D               | FiveThirtyEight, `polls/2024-averages/presidential_primary_averages_2024.csv`                  | Daily smoothed avg  |
+| 2024 R               | same as above                                                                                  | Daily smoothed avg  |
+| 2028 D/R             | Wikipedia nationwide primary polling pages (individual polls, all years on the page)           | Individual polls    |
 
 Repos:
 - `github.com/fivethirtyeight/data` (polls/ directory)
-- `en.wikipedia.org/wiki/2028_United_States_presidential_election`
+- `en.wikipedia.org/wiki/Nationwide_opinion_polling_for_the_2028_Democratic_Party_presidential_primaries`
+- `en.wikipedia.org/wiki/Nationwide_opinion_polling_for_the_2028_Republican_Party_presidential_primaries`
 
 ### Notes on the data
 
@@ -114,16 +141,15 @@ Repos:
   per day). The tool's 30-day trailing average re-smooths them slightly. Set the
   averaging window to **1** to see the raw 538 average for historical cycles.
 - **2028 rows** are individual polls (pollster = firm name). The 30-day window is
-  appropriate for these.
+  appropriate for these. The scraper covers every year-section table on the
+  nationwide wiki pages (currently 2024–present).
 - `raw/poll_sources_2028.csv` records the poll source URLs found during the
   latest scraper run.
 - Some 2012 R and 2016 R candidates are missing from 538 very early in the cycle;
   that's genuine absence of tracked polling, not a tool bug.
 - 2012 D and 2020 R are omitted (uncontested incumbents).
-- Re-fetching and re-inlining: the scripts aren't shipped, but regenerating is
-  straightforward — pull the three source CSVs, concatenate, filter to `state == "National"`,
-  and re-paste into the `DEFAULT_CSV` template literal in `index.html`. Or just
-  click **Load CSV…** and point at your own file.
+- To regenerate from scratch: `python3 scripts/update_polls.py --fetch-historical --update-html`.
+  Or click **Load CSV…** in the sidebar and point at your own file.
 
 ## Election dates
 
@@ -144,7 +170,8 @@ and have no meaningful primary polling to compare against.)
 ## Files
 
 - `index.html` — the app. Single file, embedded data. Chart.js loaded from CDN.
-- `polls.csv` — source-of-truth data. Replace this.
-- `scripts/update_polls.py` — daily scraper and data rebuild tool.
+- `polls.csv` — source-of-truth data (historical averages + 2028 individual polls).
+- `scripts/update_polls.py` — internet scraper for current + historical polling; rebuilds site data.
+- `raw/` — cached wiki dumps, 2028 extract CSVs, and FiveThirtyEight historical source files.
 - `.github/workflows/update-polls.yml` — scheduled GitHub Actions refresh.
 - `README.md` — this file.
