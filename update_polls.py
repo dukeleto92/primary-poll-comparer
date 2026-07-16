@@ -3,15 +3,28 @@
 
 Sources
 -------
-Current (2028 D/R nationwide individual polls)
+Current (2028 D/R nationwide individual polls; merged + deduplicated)
   Wikipedia:
     - Nationwide opinion polling for the 2028 Democratic Party presidential primaries
     - Nationwide opinion polling for the 2028 Republican Party presidential primaries
+  VoteHub (api.votehub.com):
+    - poll_type=presidential-primary (2028 Democratic / 2028 Republican subjects)
 
-Historical (daily smoothed averages, National only)
+Historical (daily smoothed averages, National only, every contested cycle)
   FiveThirtyEight open data on GitHub:
-    - polls/pres_primary_avgs_1980-2016.csv  (2000–2016 cycles)
-    - polls/2024-averages/presidential_primary_averages_2024.csv  (2020 D, 2024 R)
+    - polls/pres_primary_avgs_1980-2016.csv
+      (1980 D/R, 1984 D, 1988 D/R, 1992 D, 1996 R, 2000 D/R, 2004 D,
+       2008 D/R, 2012 R, 2016 D/R)
+    - polls/2024-averages/presidential_primary_averages_2024.csv
+      (2020 D, 2024 D, 2024 R)
+
+Each 2028 source degrades gracefully: on fetch failure the cached copy in
+raw/ is parsed instead, and a source with no cache is skipped with a warning
+rather than aborting the run.
+
+Not used: RealClearPolling (Cloudflare-blocked for non-browser clients),
+270toWin (data rendered client-side only), FiveThirtyEight 2028 (shut down;
+projects.fivethirtyeight.com archives now redirect to abcnews.com).
 
 Usage
 -----
@@ -44,7 +57,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 RAW_DIR = ROOT / "raw"
 POLL_FIELDS = ["cycle", "party", "candidate", "pollster", "date", "pct"]
-SOURCE_FIELDS = ["party", "pollster", "date", "source_url", "source_label"]
+SOURCE_FIELDS = ["party", "pollster", "date", "source_url", "source_label", "provider"]
 USER_AGENT = "primary-poll-compare/2.0 (local data refresh; educational)"
 
 WIKI_API = "https://en.wikipedia.org/w/api.php"
@@ -60,6 +73,10 @@ WIKI_FALLBACK_SECTIONS = {
     "D": ("2028 United States presidential election", "Democratic primary"),
     "R": ("2028 United States presidential election", "Republican primary"),
 }
+
+# VoteHub poll aggregator API (individual 2028 primary polls, national).
+VOTEHUB_API = "https://api.votehub.com/polls?poll_type=presidential-primary"
+VOTEHUB_SUBJECTS = {"2028 Democratic": "D", "2028 Republican": "R"}
 
 # FiveThirtyEight open-data CSVs (historical averages).
 FTE_SOURCES = {
@@ -91,6 +108,7 @@ class SourceRow:
     date: str
     source_url: str
     source_label: str
+    provider: str = "wikipedia"
 
 
 # ---------------------------------------------------------------------------
@@ -352,6 +370,7 @@ CANDIDATE_ALIASES = {
     "Kamala Harris": "Harris",
     "Gavin Newsom": "Newsom",
     "Alexandria Ocasio-Cortez": "Ocasio-Cortez",
+    "Alexandria Ocasio Cortez": "Ocasio-Cortez",  # unhyphenated variant seen in VoteHub
     "AOC": "Ocasio-Cortez",
     "JB Pritzker": "Pritzker",
     "J. B. Pritzker": "Pritzker",
@@ -376,6 +395,7 @@ CANDIDATE_ALIASES = {
     "Robert F. Kennedy Jr.": "Kennedy Jr.",
     "RFK Jr.": "Kennedy Jr.",
     "Vivek Ramaswamy": "Ramaswamy",
+    "Vivek Ramswamy": "Ramaswamy",  # misspelling seen in VoteHub
     "Marco Rubio": "Rubio",
     "Donald Trump": "Trump",
     "Donald Trump Jr.": "Trump Jr.",
@@ -391,7 +411,16 @@ CANDIDATE_ALIASES = {
 
 SKIP_HEADERS = {
     "other",
+    "others",
     "undecided",
+    "unsure",
+    "not sure",
+    "don't know",
+    "none of the above",
+    "no one",
+    "someone else",
+    "another candidate",
+    "would not vote",
     "sample size",
     "poll source",
     "date(s) administered",
@@ -404,6 +433,13 @@ SKIP_HEADERS = {
     "aggregator",
     "updated",
 }
+
+NAME_SUFFIXES = {"Jr.", "Jr", "Sr.", "Sr", "II", "III", "IV"}
+
+
+def surname(name: str) -> str:
+    parts = [p for p in name.replace(",", "").split() if p not in NAME_SUFFIXES]
+    return parts[-1] if parts else name
 
 
 def normalize_candidate(header: str) -> str | None:
@@ -418,7 +454,12 @@ def normalize_candidate(header: str) -> str | None:
     # Already a short last name used as a header? Keep it.
     if " " not in name and name[:1].isupper():
         return name
-    return CANDIDATE_ALIASES.get(name, name)
+    # Full name from an aggregator feed — reduce to the surname so rows from
+    # different sources merge under one label.
+    short = surname(name)
+    if short[:1].isupper():
+        return short
+    return name
 
 
 def parse_poll_table(party: str, table: str, fallback_year: int | None = None) -> tuple[list[PollRow], list[SourceRow]]:
@@ -514,36 +555,170 @@ def parse_party_wikitext(party: str, wikitext: str) -> tuple[list[PollRow], list
     return all_polls, all_sources
 
 
-def load_2028_from_wikipedia(raw_dir: Path, no_fetch: bool) -> tuple[list[PollRow], list[SourceRow]]:
+def load_2028_from_wikipedia(
+    raw_dir: Path, no_fetch: bool
+) -> tuple[list[PollRow], list[SourceRow], list[str]]:
     all_polls: list[PollRow] = []
     all_sources: list[SourceRow] = []
+    warnings: list[str] = []
     for party, title in WIKI_NATIONWIDE.items():
         cache_path = raw_dir / f"wiki_2028_{party}_nationwide.wiki"
+        wikitext: str | None = None
         if no_fetch:
             if not cache_path.exists():
-                raise RuntimeError(f"--no-fetch set but missing {cache_path}")
+                warnings.append(f"Wikipedia [{party}] skipped: --no-fetch set but missing {cache_path}")
+                continue
             wikitext = cache_path.read_text(encoding="utf-8")
-            print(f"[{party}] reading cached {cache_path.name}")
+            print(f"[wikipedia {party}] reading cached {cache_path.name}")
         else:
-            print(f"[{party}] fetching Wikipedia: {title}")
+            print(f"[wikipedia {party}] fetching: {title}")
             try:
-                wikitext = fetch_wikitext(title)
-            except RuntimeError as primary_err:
-                # Fall back to older nested-section layout on the main article.
-                fb_title, fb_section = WIKI_FALLBACK_SECTIONS[party]
-                print(f"[{party}] primary page failed ({primary_err}); trying fallback section on main article")
-                article = fetch_wikitext(fb_title)
-                wikitext = extract_heading_section(article, fb_section)
-            cache_path.write_text(wikitext, encoding="utf-8")
+                try:
+                    wikitext = fetch_wikitext(title)
+                except RuntimeError as primary_err:
+                    # Fall back to older nested-section layout on the main article.
+                    fb_title, fb_section = WIKI_FALLBACK_SECTIONS[party]
+                    print(f"[wikipedia {party}] primary page failed ({primary_err}); trying fallback section")
+                    article = fetch_wikitext(fb_title)
+                    wikitext = extract_heading_section(article, fb_section)
+                cache_path.write_text(wikitext, encoding="utf-8")
+            except RuntimeError as exc:
+                if cache_path.exists():
+                    warnings.append(f"Wikipedia [{party}] fetch failed ({exc}); using cached {cache_path.name}")
+                    wikitext = cache_path.read_text(encoding="utf-8")
+                else:
+                    warnings.append(f"Wikipedia [{party}] skipped: {exc} (no cache available)")
+                    continue
 
-        polls, sources = parse_party_wikitext(party, wikitext)
-        print(f"[{party}] {len(polls)} candidate-rows from {len(sources)} source polls")
+        try:
+            polls, sources = parse_party_wikitext(party, wikitext)
+        except RuntimeError as exc:
+            warnings.append(f"Wikipedia [{party}] skipped: {exc}")
+            continue
+        print(f"[wikipedia {party}] {len(polls)} candidate-rows from {len(sources)} source polls")
         all_polls.extend(polls)
         all_sources.extend(sources)
+    return all_polls, all_sources, warnings
+
+
+def parse_votehub_payload(payload: list[dict]) -> tuple[list[PollRow], list[SourceRow]]:
+    polls: list[PollRow] = []
+    sources: list[SourceRow] = []
+    for poll in payload:
+        party = VOTEHUB_SUBJECTS.get((poll.get("subject") or "").strip())
+        if party is None:
+            continue
+        # Wikipedia's convention (and this dataset's) is first day administered.
+        date = poll.get("start_date") or poll.get("end_date") or ""
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
+            continue
+        pollster = (poll.get("pollster") or "").strip()
+        if not pollster:
+            continue
+        sources.append(SourceRow(party, pollster, date, poll.get("url") or "", pollster, "votehub"))
+        for answer in poll.get("answers") or []:
+            candidate = normalize_candidate(str(answer.get("choice") or ""))
+            if not candidate:
+                continue
+            try:
+                pct = float(answer.get("pct"))
+            except (TypeError, ValueError):
+                continue
+            if not 0 <= pct <= 100:
+                continue
+            polls.append(PollRow("2028", party, candidate, pollster, date, f"{pct:.1f}"))
+    return polls, sources
+
+
+def load_2028_from_votehub(raw_dir: Path, no_fetch: bool) -> tuple[list[PollRow], list[SourceRow], list[str]]:
+    cache_path = raw_dir / "votehub_2028.json"
+    warnings: list[str] = []
+    payload: list[dict] | None = None
+    if no_fetch:
+        if not cache_path.exists():
+            return [], [], [f"VoteHub skipped: --no-fetch set but missing {cache_path}"]
+        payload = json.loads(cache_path.read_text(encoding="utf-8"))
+        print(f"[votehub] reading cached {cache_path.name}")
+    else:
+        print(f"[votehub] fetching: {VOTEHUB_API}")
+        try:
+            payload = json.loads(http_get(VOTEHUB_API).decode("utf-8"))
+            if not isinstance(payload, list):
+                raise RuntimeError("VoteHub API returned unexpected payload (not a list)")
+            cache_path.write_text(json.dumps(payload, indent=1), encoding="utf-8")
+        except (RuntimeError, json.JSONDecodeError) as exc:
+            if cache_path.exists():
+                warnings.append(f"VoteHub fetch failed ({exc}); using cached {cache_path.name}")
+                payload = json.loads(cache_path.read_text(encoding="utf-8"))
+            else:
+                return [], [], [f"VoteHub skipped: {exc} (no cache available)"]
+
+    polls, sources = parse_votehub_payload(payload)
+    print(f"[votehub] {len(polls)} candidate-rows from {len(sources)} source polls")
+    return polls, sources, warnings
+
+
+def pollster_key(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", name.lower())
+
+
+def drop_duplicate_polls(
+    kept_sources: list[SourceRow],
+    polls: list[PollRow],
+    sources: list[SourceRow],
+    date_fuzz_days: int = 3,
+) -> tuple[list[PollRow], list[SourceRow]]:
+    """Drop polls already covered by ``kept_sources``.
+
+    Two source polls are the same survey when they share a party, their dates
+    are within ``date_fuzz_days``, and one normalized pollster name contains
+    the other (sources disagree on suffixes like "College" or "& Associates").
+    """
+    index: dict[str, list[tuple[dt.date, str]]] = {}
+    for s in kept_sources:
+        try:
+            when = dt.date.fromisoformat(s.date)
+        except ValueError:
+            continue
+        index.setdefault(s.party, []).append((when, pollster_key(s.pollster)))
+
+    def is_duplicate(party: str, date: str, pollster: str) -> bool:
+        key = pollster_key(pollster)
+        if not key:
+            return False
+        try:
+            when = dt.date.fromisoformat(date)
+        except ValueError:
+            return False
+        return any(
+            abs((when - seen_date).days) <= date_fuzz_days and (key in seen_key or seen_key in key)
+            for seen_date, seen_key in index.get(party, [])
+        )
+
+    return (
+        [p for p in polls if not is_duplicate(p.party, p.date, p.pollster)],
+        [s for s in sources if not is_duplicate(s.party, s.date, s.pollster)],
+    )
+
+
+def load_2028(raw_dir: Path, no_fetch: bool) -> tuple[list[PollRow], list[SourceRow], list[str]]:
+    """Merge every 2028 source, deduplicating in priority order (Wikipedia first)."""
+    all_polls, all_sources, warnings = load_2028_from_wikipedia(raw_dir, no_fetch)
+
+    vh_polls, vh_sources, vh_warnings = load_2028_from_votehub(raw_dir, no_fetch)
+    warnings.extend(vh_warnings)
+    unique_polls, unique_sources = drop_duplicate_polls(all_sources, vh_polls, vh_sources)
+    if vh_sources:
+        print(
+            f"[votehub] kept {len(unique_sources)} polls not already on Wikipedia "
+            f"({len(vh_sources) - len(unique_sources)} duplicates dropped)"
+        )
+    all_polls.extend(unique_polls)
+    all_sources.extend(unique_sources)
 
     all_polls = sorted(set(all_polls), key=lambda p: (p.party, p.date, p.pollster, p.candidate), reverse=True)
     all_sources = sorted(set(all_sources), key=lambda s: (s.party, s.date, s.pollster), reverse=True)
-    return all_polls, all_sources
+    return all_polls, all_sources, warnings
 
 
 # ---------------------------------------------------------------------------
@@ -553,6 +728,7 @@ def load_2028_from_wikipedia(raw_dir: Path, no_fetch: bool) -> tuple[list[PollRo
 
 def short_candidate_name(name: str) -> str:
     explicit = {
+        "Pete du Pont": "du Pont",
         "Al Gore": "Gore",
         "George W. Bush": "Bush",
         "Gary L. Bauer": "Bauer",
@@ -580,14 +756,21 @@ def short_candidate_name(name: str) -> str:
     }
     if name in explicit:
         return explicit[name]
-    cleaned = name.replace(",", "")
-    parts = [p for p in cleaned.split() if p not in {"Jr.", "Jr", "III", "II"}]
-    return parts[-1] if parts else name
+    return surname(name)
 
 
 def build_historical_rows(raw_dir: Path) -> list[dict[str, str]]:
     rows: list[dict[str, str]] = []
+    # Every contested National race in the 538 file (uncontested incumbent
+    # renominations — 1984 R, 1992 R, 2012 D — aren't tracked there).
     wanted_538 = {
+        "1980D": ("1980", "D"),
+        "1980R": ("1980", "R"),
+        "1984D": ("1984", "D"),
+        "1988D": ("1988", "D"),
+        "1988R": ("1988", "R"),
+        "1992D": ("1992", "D"),
+        "1996R": ("1996", "R"),
         "2000D": ("2000", "D"),
         "2000R": ("2000", "R"),
         "2004D": ("2004", "D"),
@@ -625,10 +808,11 @@ def build_historical_rows(raw_dir: Path) -> list[dict[str, str]]:
         for row in csv.DictReader(f):
             if row["state"] != "National":
                 continue
-            if not (
-                (row["cycle"] == "2020" and row["party"] == "DEM")
-                or (row["cycle"] == "2024" and row["party"] == "REP")
-            ):
+            if (row["cycle"], row["party"]) not in {
+                ("2020", "DEM"),
+                ("2024", "DEM"),
+                ("2024", "REP"),
+            }:
                 continue
             rows.append(
                 {
@@ -659,8 +843,9 @@ def write_polls(path: Path, rows: list[dict[str, str] | PollRow], include_header
                 "# Lines starting with '#' are comments and are ignored.\n"
                 "#\n"
                 "# 2028 rows are refreshed from Wikipedia nationwide primary polling\n"
-                "# tables by scripts/update_polls.py. Historical rows come from\n"
-                "# FiveThirtyEight open data (National averages).\n"
+                "# tables and the VoteHub polls API (merged, deduplicated) by\n"
+                "# scripts/update_polls.py. Historical rows come from FiveThirtyEight\n"
+                "# open data (National averages, every contested cycle 1980-2024).\n"
                 f"# Last refreshed: {dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}\n"
                 "# ------------------------------------------------------------------\n\n"
             )
@@ -708,8 +893,12 @@ def summarize(polls: list[PollRow], sources: list[SourceRow]) -> None:
             print(f"  {party}: no sources")
             continue
         dates = [s.date for s in ss]
+        providers = sorted({s.provider or "wikipedia" for s in ss})
+        by_provider = ", ".join(
+            f"{sum(1 for s in ss if (s.provider or 'wikipedia') == p)} {p}" for p in providers
+        )
         print(
-            f"  {party}: {len(ss)} polls, "
+            f"  {party}: {len(ss)} polls ({by_provider}), "
             f"{sum(1 for p in polls if p.party == party)} rows, "
             f"date range {min(dates)} → {max(dates)}"
         )
@@ -772,10 +961,16 @@ def main() -> int:
         if sources_path.exists():
             with sources_path.open(newline="", encoding="utf-8") as f:
                 for row in csv.DictReader(f):
-                    all_sources.append(SourceRow(**{k: row[k] for k in SOURCE_FIELDS}))
+                    fields = {k: row.get(k, "") for k in SOURCE_FIELDS}
+                    fields["provider"] = fields["provider"] or "wikipedia"
+                    all_sources.append(SourceRow(**fields))
         print(f"Loaded {len(all_polls)} existing 2028 rows from {raw_polls_path.name}")
     else:
-        all_polls, all_sources = load_2028_from_wikipedia(raw_dir, no_fetch=args.no_fetch)
+        all_polls, all_sources, warnings = load_2028(raw_dir, no_fetch=args.no_fetch)
+        for warning in warnings:
+            print(f"warning: {warning}", file=sys.stderr)
+        if not all_polls:
+            raise RuntimeError("every 2028 source failed; refusing to write an empty dataset")
         write_polls(raw_dir / "polls_2028.csv", all_polls, include_header_comment=False)
         write_sources(raw_dir / "poll_sources_2028.csv", all_sources)
 
@@ -792,7 +987,10 @@ def main() -> int:
     print(f"Historical average rows: {len(historical_rows)}")
     print(f"Wrote {polls_path.relative_to(ROOT)} ({polls_path.stat().st_size:,} bytes)")
     if not args.historical_only:
-        print("Wrote raw/polls_2028.csv, raw/poll_sources_2028.csv, raw/wiki_2028_{D,R}_nationwide.wiki")
+        print(
+            "Wrote raw/polls_2028.csv, raw/poll_sources_2028.csv, "
+            "raw/wiki_2028_{D,R}_nationwide.wiki, raw/votehub_2028.json"
+        )
     if args.update_html:
         print("Updated embedded DEFAULT_CSV in index.html.")
     return 0
