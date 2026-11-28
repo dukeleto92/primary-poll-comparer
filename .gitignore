@@ -1,0 +1,4 @@
+# Download caches (FiveThirtyEight source files are ~40 MB; Wikipedia/VoteHub responses)
+raw/
+__pycache__/
+*.pyc
