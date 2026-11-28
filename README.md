@@ -30,7 +30,7 @@ average reaches today's date). An open page re-checks `data.js` every 10
 minutes and redraws when it changes. The page shows when data was last refreshed,
 and the status turns red if that was more than 48 hours ago.
 
-To publish: **Settings → Pages → Deploy from a branch → `main` / root**.
+The site is hosted on Vercel, which redeploys production on every push to `main`, including the scheduled data commits. Vercel Web Analytics is enabled through the script tag in `index.html`.
 
 ## Data and method
 
