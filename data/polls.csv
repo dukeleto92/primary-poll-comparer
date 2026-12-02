@@ -17359,6 +17359,16 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-D,New York Times/Siena College,2026-10-12,2026-10-19,1170,LV,Beshear,1,https://www.nytimes.com/interactive/2026/10/23/polls/times-siena-poll-crosstabs.html,wikipedia
 2028-D,New York Times/Siena College,2026-10-12,2026-10-19,1170,LV,Pritzker,1,https://www.nytimes.com/interactive/2026/10/23/polls/times-siena-poll-crosstabs.html,wikipedia
 2028-D,New York Times/Siena College,2026-10-12,2026-10-19,1170,LV,Booker,0,https://www.nytimes.com/interactive/2026/10/23/polls/times-siena-poll-crosstabs.html,wikipedia
+2028-D,Siena-NYT,2026-10-12,2026-10-19,3494,LV,Harris,11,https://www.nytimes.com/interactive/2026/10/23/polls/times-siena-poll-crosstabs.html,votehub
+2028-D,Siena-NYT,2026-10-12,2026-10-19,3494,LV,Newsom,11,https://www.nytimes.com/interactive/2026/10/23/polls/times-siena-poll-crosstabs.html,votehub
+2028-D,Siena-NYT,2026-10-12,2026-10-19,3494,LV,Buttigieg,8,https://www.nytimes.com/interactive/2026/10/23/polls/times-siena-poll-crosstabs.html,votehub
+2028-D,Siena-NYT,2026-10-12,2026-10-19,3494,LV,Ocasio-Cortez,6,https://www.nytimes.com/interactive/2026/10/23/polls/times-siena-poll-crosstabs.html,votehub
+2028-D,Siena-NYT,2026-10-12,2026-10-19,3494,LV,Ossoff,5,https://www.nytimes.com/interactive/2026/10/23/polls/times-siena-poll-crosstabs.html,votehub
+2028-D,Siena-NYT,2026-10-12,2026-10-19,3494,LV,Kelly,3,https://www.nytimes.com/interactive/2026/10/23/polls/times-siena-poll-crosstabs.html,votehub
+2028-D,Siena-NYT,2026-10-12,2026-10-19,3494,LV,Shapiro,2,https://www.nytimes.com/interactive/2026/10/23/polls/times-siena-poll-crosstabs.html,votehub
+2028-D,Siena-NYT,2026-10-12,2026-10-19,3494,LV,Beshear,1,https://www.nytimes.com/interactive/2026/10/23/polls/times-siena-poll-crosstabs.html,votehub
+2028-D,Siena-NYT,2026-10-12,2026-10-19,3494,LV,Booker,1,https://www.nytimes.com/interactive/2026/10/23/polls/times-siena-poll-crosstabs.html,votehub
+2028-D,Siena-NYT,2026-10-12,2026-10-19,3494,LV,Pritzker,1,https://www.nytimes.com/interactive/2026/10/23/polls/times-siena-poll-crosstabs.html,votehub
 2028-D,Leger,2026-10-23,2026-10-25,375,A,Harris,22,https://leger360.com/en/2026-u-s-midterms/,wikipedia
 2028-D,Leger,2026-10-23,2026-10-25,375,A,Newsom,14,https://leger360.com/en/2026-u-s-midterms/,wikipedia
 2028-D,Leger,2026-10-23,2026-10-25,375,A,Buttigieg,8,https://leger360.com/en/2026-u-s-midterms/,wikipedia
