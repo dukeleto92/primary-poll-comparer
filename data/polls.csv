@@ -17461,6 +17461,14 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Kelly,4.2,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
 2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Pritzker,3.4,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
 2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Shapiro,2.6,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
+2028-D,HarrisX,2026-11-20,2026-11-23,2150,RV,Harris,34,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,votehub
+2028-D,HarrisX,2026-11-20,2026-11-23,2150,RV,Newsom,20,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,votehub
+2028-D,HarrisX,2026-11-20,2026-11-23,2150,RV,Ocasio-Cortez,11,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,votehub
+2028-D,HarrisX,2026-11-20,2026-11-23,2150,RV,Buttigieg,9,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,votehub
+2028-D,HarrisX,2026-11-20,2026-11-23,2150,RV,Ossoff,9,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,votehub
+2028-D,HarrisX,2026-11-20,2026-11-23,2150,RV,Shapiro,6,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,votehub
+2028-D,HarrisX,2026-11-20,2026-11-23,2150,RV,Pritzker,3,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,votehub
+2028-D,HarrisX,2026-11-20,2026-11-23,2150,RV,Beshear,2,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,votehub
 2028-D,Harvard CAPS/Harris,2026-11-20,2026-11-23,2150,RV,Harris,34,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,wikipedia
 2028-D,Harvard CAPS/Harris,2026-11-20,2026-11-23,2150,RV,Newsom,20,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,wikipedia
 2028-D,Harvard CAPS/Harris,2026-11-20,2026-11-23,2150,RV,Ocasio-Cortez,11,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,wikipedia
@@ -18396,3 +18404,16 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-R,Emerson College,2026-11-14,2026-11-16,418,V,Cruz,4,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
 2028-R,Emerson College,2026-11-14,2026-11-16,418,V,Haley,3,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
 2028-R,Emerson College,2026-11-14,2026-11-16,418,V,Kennedy,1,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
+2028-R,Prolific,2026-11-30,2026-12-01,,RV,Rubio,29.5,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
+2028-R,Prolific,2026-11-30,2026-12-01,,RV,Vance,29,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
+2028-R,Prolific,2026-11-30,2026-12-01,,RV,DeSantis,12.4,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
+2028-R,Prolific,2026-11-30,2026-12-01,,RV,Trump Jr.,8,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
+2028-R,Prolific,2026-11-30,2026-12-01,,RV,yet,6.6,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
+2028-R,Prolific,2026-11-30,2026-12-01,,RV,Kennedy,3.1,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
+2028-R,Prolific,2026-11-30,2026-12-01,,RV,Cruz,1.9,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
+2028-R,Prolific,2026-11-30,2026-12-01,,RV,Carlson,1.4,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
+2028-R,Prolific,2026-11-30,2026-12-01,,RV,Ramaswamy,1.3,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
+2028-R,Prolific,2026-11-30,2026-12-01,,RV,Trump,0.6,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
+2028-R,Prolific,2026-11-30,2026-12-01,,RV,Youngkin,0.3,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
+2028-R,Prolific,2026-11-30,2026-12-01,,RV,Kemp,0.2,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
+2028-R,Prolific,2026-11-30,2026-12-01,,RV,Massie,0.2,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
