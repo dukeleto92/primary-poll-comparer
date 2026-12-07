@@ -17397,6 +17397,16 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-D,AtlasIntel,2026-10-28,2026-11-01,3566,LV,Shapiro,3.4,https://www.atlasintel.org/poll/usa-national-2026-11-01,wikipedia
 2028-D,AtlasIntel,2026-10-28,2026-11-01,3566,LV,Pritzker,2.5,https://www.atlasintel.org/poll/usa-national-2026-11-01,wikipedia
 2028-D,AtlasIntel,2026-10-28,2026-11-01,3566,LV,Booker,1.5,https://www.atlasintel.org/poll/usa-national-2026-11-01,wikipedia
+2028-D,Lord Ashcroft Polls,2026-10-09,2026-11-01,4566,A,Harris,26,https://lordashcroftpolls.com/2026/12/why-the-democrats-dont-have-the-next-presidential-election-in-the-bag/,wikipedia
+2028-D,Lord Ashcroft Polls,2026-10-09,2026-11-01,4566,A,Newsom,15,https://lordashcroftpolls.com/2026/12/why-the-democrats-dont-have-the-next-presidential-election-in-the-bag/,wikipedia
+2028-D,Lord Ashcroft Polls,2026-10-09,2026-11-01,4566,A,Ocasio-Cortez,9,https://lordashcroftpolls.com/2026/12/why-the-democrats-dont-have-the-next-presidential-election-in-the-bag/,wikipedia
+2028-D,Lord Ashcroft Polls,2026-10-09,2026-11-01,4566,A,Buttigieg,8,https://lordashcroftpolls.com/2026/12/why-the-democrats-dont-have-the-next-presidential-election-in-the-bag/,wikipedia
+2028-D,Lord Ashcroft Polls,2026-10-09,2026-11-01,4566,A,Ossoff,5,https://lordashcroftpolls.com/2026/12/why-the-democrats-dont-have-the-next-presidential-election-in-the-bag/,wikipedia
+2028-D,Lord Ashcroft Polls,2026-10-09,2026-11-01,4566,A,Kelly,4,https://lordashcroftpolls.com/2026/12/why-the-democrats-dont-have-the-next-presidential-election-in-the-bag/,wikipedia
+2028-D,Lord Ashcroft Polls,2026-10-09,2026-11-01,4566,A,Shapiro,4,https://lordashcroftpolls.com/2026/12/why-the-democrats-dont-have-the-next-presidential-election-in-the-bag/,wikipedia
+2028-D,Lord Ashcroft Polls,2026-10-09,2026-11-01,4566,A,Booker,3,https://lordashcroftpolls.com/2026/12/why-the-democrats-dont-have-the-next-presidential-election-in-the-bag/,wikipedia
+2028-D,Lord Ashcroft Polls,2026-10-09,2026-11-01,4566,A,Beshear,2,https://lordashcroftpolls.com/2026/12/why-the-democrats-dont-have-the-next-presidential-election-in-the-bag/,wikipedia
+2028-D,Lord Ashcroft Polls,2026-10-09,2026-11-01,4566,A,Pritzker,2,https://lordashcroftpolls.com/2026/12/why-the-democrats-dont-have-the-next-presidential-election-in-the-bag/,wikipedia
 2028-D,Cygnal,2026-11-04,2026-11-05,3000,RV,Buttigieg,18.5,https://www.cygn.al/news/post-mortem-poll-turnout-dips-and-trump-defectors-each-drove-half-of-democrats-win-as-rubio-edges-vance-for-2028/,wikipedia
 2028-D,Cygnal,2026-11-04,2026-11-05,3000,RV,Ocasio-Cortez,17.9,https://www.cygn.al/news/post-mortem-poll-turnout-dips-and-trump-defectors-each-drove-half-of-democrats-win-as-rubio-edges-vance-for-2028/,wikipedia
 2028-D,Cygnal,2026-11-04,2026-11-05,3000,RV,Harris,13.6,https://www.cygn.al/news/post-mortem-poll-turnout-dips-and-trump-defectors-each-drove-half-of-democrats-win-as-rubio-edges-vance-for-2028/,wikipedia
