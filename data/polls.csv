@@ -17487,6 +17487,16 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-D,Harvard CAPS/Harris,2026-11-20,2026-11-23,2150,RV,Shapiro,6,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,wikipedia
 2028-D,Harvard CAPS/Harris,2026-11-20,2026-11-23,2150,RV,Pritzker,3,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,wikipedia
 2028-D,Harvard CAPS/Harris,2026-11-20,2026-11-23,2150,RV,Beshear,2,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,wikipedia
+2028-D,Manhattan Institute,2026-11-19,2026-11-23,840,RV,Ocasio-Cortez,15,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-D,Manhattan Institute,2026-11-19,2026-11-23,840,RV,Ossoff,13,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-D,Manhattan Institute,2026-11-19,2026-11-23,840,RV,Buttigieg,11,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-D,Manhattan Institute,2026-11-19,2026-11-23,840,RV,Harris,8,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-D,Manhattan Institute,2026-11-19,2026-11-23,840,RV,Newsom,7,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-D,Manhattan Institute,2026-11-19,2026-11-23,840,RV,Kelly,5,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-D,Manhattan Institute,2026-11-19,2026-11-23,840,RV,Booker,3,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-D,Manhattan Institute,2026-11-19,2026-11-23,840,RV,Pritzker,2,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-D,Manhattan Institute,2026-11-19,2026-11-23,840,RV,Beshear,1,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-D,Manhattan Institute,2026-11-19,2026-11-23,840,RV,Shapiro,1,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
 2028-D,Prolific,2026-11-30,2026-12-01,640,RV,Harris,19.5,https://www.prolific.com/polling/tracker-president-trump-approval,wikipedia
 2028-D,Prolific,2026-11-30,2026-12-01,640,RV,Ossoff,12.7,https://www.prolific.com/polling/tracker-president-trump-approval,wikipedia
 2028-D,Prolific,2026-11-30,2026-12-01,640,RV,Newsom,11.4,https://www.prolific.com/polling/tracker-president-trump-approval,wikipedia
@@ -17497,6 +17507,15 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-D,Prolific,2026-11-30,2026-12-01,640,RV,Pritzker,2.7,https://www.prolific.com/polling/tracker-president-trump-approval,wikipedia
 2028-D,Prolific,2026-11-30,2026-12-01,640,RV,Beshear,1.9,https://www.prolific.com/polling/tracker-president-trump-approval,wikipedia
 2028-D,Prolific,2026-11-30,2026-12-01,640,RV,Booker,1.5,https://www.prolific.com/polling/tracker-president-trump-approval,wikipedia
+2028-D,Zogby Analytics,2026-12-01,2026-12-02,492,LV,Harris,30.8,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-D,Zogby Analytics,2026-12-01,2026-12-02,492,LV,Newsom,14.3,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-D,Zogby Analytics,2026-12-01,2026-12-02,492,LV,Ocasio-Cortez,10.4,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-D,Zogby Analytics,2026-12-01,2026-12-02,492,LV,Buttigieg,8.9,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-D,Zogby Analytics,2026-12-01,2026-12-02,492,LV,Shapiro,8.2,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-D,Zogby Analytics,2026-12-01,2026-12-02,492,LV,Ossoff,6.2,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-D,Zogby Analytics,2026-12-01,2026-12-02,492,LV,Kelly,5.9,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-D,Zogby Analytics,2026-12-01,2026-12-02,492,LV,Booker,3.4,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-D,Zogby Analytics,2026-12-01,2026-12-02,492,LV,Beshear,0.8,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
 2028-R,Echelon Insights,2024-01-16,2024-01-18,832,RV,DeSantis,27,https://x.com/Politics_Polls/status/1749632663122505993?s=20,wikipedia
 2028-R,Echelon Insights,2024-01-16,2024-01-18,832,RV,Haley,19,https://x.com/Politics_Polls/status/1749632663122505993?s=20,wikipedia
 2028-R,Echelon Insights,2024-01-16,2024-01-18,832,RV,Ramaswamy,18,https://x.com/Politics_Polls/status/1749632663122505993?s=20,wikipedia
@@ -18364,11 +18383,11 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-R,Clarity Campaign Labs,2026-10-15,2026-10-21,413,LV,DeSantis,9,https://www.claritycampaigns.com/clarity-omnibus-2026-oct,wikipedia
 2028-R,Clarity Campaign Labs,2026-10-15,2026-10-21,413,LV,Kennedy,5,https://www.claritycampaigns.com/clarity-omnibus-2026-oct,wikipedia
 2028-R,Clarity Campaign Labs,2026-10-15,2026-10-21,413,LV,Cruz,2,https://www.claritycampaigns.com/clarity-omnibus-2026-oct,wikipedia
-2028-R,AtlasIntel,2026-10-28,2026-11-01,3566,LV,Rubio,45.6,https://cdn1.atlasintel.org/2026_midterms__national_poll_110126_1_87e74540c4d7f251.pdf,wikipedia
-2028-R,AtlasIntel,2026-10-28,2026-11-01,3566,LV,Vance,32.9,https://cdn1.atlasintel.org/2026_midterms__national_poll_110126_1_87e74540c4d7f251.pdf,wikipedia
-2028-R,AtlasIntel,2026-10-28,2026-11-01,3566,LV,DeSantis,4.5,https://cdn1.atlasintel.org/2026_midterms__national_poll_110126_1_87e74540c4d7f251.pdf,wikipedia
-2028-R,AtlasIntel,2026-10-28,2026-11-01,3566,LV,Trump Jr.,2.3,https://cdn1.atlasintel.org/2026_midterms__national_poll_110126_1_87e74540c4d7f251.pdf,wikipedia
-2028-R,AtlasIntel,2026-10-28,2026-11-01,3566,LV,Cruz,1.4,https://cdn1.atlasintel.org/2026_midterms__national_poll_110126_1_87e74540c4d7f251.pdf,wikipedia
+2028-R,AtlasIntel,2026-10-28,2026-11-01,3566,LV,Rubio,46,https://cdn1.atlasintel.org/2026_midterms__national_poll_110126_1_87e74540c4d7f251.pdf,wikipedia
+2028-R,AtlasIntel,2026-10-28,2026-11-01,3566,LV,Vance,33,https://cdn1.atlasintel.org/2026_midterms__national_poll_110126_1_87e74540c4d7f251.pdf,wikipedia
+2028-R,AtlasIntel,2026-10-28,2026-11-01,3566,LV,DeSantis,5,https://cdn1.atlasintel.org/2026_midterms__national_poll_110126_1_87e74540c4d7f251.pdf,wikipedia
+2028-R,AtlasIntel,2026-10-28,2026-11-01,3566,LV,Trump Jr.,2,https://cdn1.atlasintel.org/2026_midterms__national_poll_110126_1_87e74540c4d7f251.pdf,wikipedia
+2028-R,AtlasIntel,2026-10-28,2026-11-01,3566,LV,Cruz,1,https://cdn1.atlasintel.org/2026_midterms__national_poll_110126_1_87e74540c4d7f251.pdf,wikipedia
 2028-R,Cygnal,2026-11-04,2026-11-05,,RV,Rubio,34,https://www.cygn.al/wp-content/uploads/2026/11/Cygnal-National-Post-Mortem-Midterms-2026.pdf,wikipedia
 2028-R,Cygnal,2026-11-04,2026-11-05,,RV,Vance,31,https://www.cygn.al/wp-content/uploads/2026/11/Cygnal-National-Post-Mortem-Midterms-2026.pdf,wikipedia
 2028-R,Cygnal,2026-11-04,2026-11-05,,RV,DeSantis,14,https://www.cygn.al/wp-content/uploads/2026/11/Cygnal-National-Post-Mortem-Midterms-2026.pdf,wikipedia
@@ -18414,16 +18433,25 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-R,Emerson College,2026-11-14,2026-11-16,418,V,Cruz,4,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
 2028-R,Emerson College,2026-11-14,2026-11-16,418,V,Haley,3,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
 2028-R,Emerson College,2026-11-14,2026-11-16,418,V,Kennedy,1,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
-2028-R,Prolific,2026-11-30,2026-12-01,,RV,Rubio,29.5,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
-2028-R,Prolific,2026-11-30,2026-12-01,,RV,Vance,29,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
-2028-R,Prolific,2026-11-30,2026-12-01,,RV,DeSantis,12.4,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
-2028-R,Prolific,2026-11-30,2026-12-01,,RV,Trump Jr.,8,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
-2028-R,Prolific,2026-11-30,2026-12-01,,RV,yet,6.6,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
-2028-R,Prolific,2026-11-30,2026-12-01,,RV,Kennedy,3.1,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
-2028-R,Prolific,2026-11-30,2026-12-01,,RV,Cruz,1.9,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
-2028-R,Prolific,2026-11-30,2026-12-01,,RV,Carlson,1.4,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
-2028-R,Prolific,2026-11-30,2026-12-01,,RV,Ramaswamy,1.3,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
-2028-R,Prolific,2026-11-30,2026-12-01,,RV,Trump,0.6,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
-2028-R,Prolific,2026-11-30,2026-12-01,,RV,Youngkin,0.3,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
-2028-R,Prolific,2026-11-30,2026-12-01,,RV,Kemp,0.2,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
-2028-R,Prolific,2026-11-30,2026-12-01,,RV,Massie,0.2,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit,votehub
+2028-R,Harvard CAPS/Harris,2026-11-20,2026-11-23,2150,RV,Vance,37,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,wikipedia
+2028-R,Harvard CAPS/Harris,2026-11-20,2026-11-23,2150,RV,Rubio,28,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,wikipedia
+2028-R,Harvard CAPS/Harris,2026-11-20,2026-11-23,2150,RV,Trump Jr.,17,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,wikipedia
+2028-R,Harvard CAPS/Harris,2026-11-20,2026-11-23,2150,RV,Kennedy,6,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,wikipedia
+2028-R,Harvard CAPS/Harris,2026-11-20,2026-11-23,2150,RV,Haley,4,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,wikipedia
+2028-R,Manhattan Institute,2026-11-19,2026-11-23,1518,RV,Rubio,42,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-R,Manhattan Institute,2026-11-19,2026-11-23,1518,RV,DeSantis,17,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-R,Manhattan Institute,2026-11-19,2026-11-23,1518,RV,Vance,17,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-R,Manhattan Institute,2026-11-19,2026-11-23,1518,RV,Trump Jr.,2,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-R,Manhattan Institute,2026-11-19,2026-11-23,1518,RV,Cruz,1,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-R,Manhattan Institute,2026-11-19,2026-11-23,1518,RV,Kennedy,1,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-R,Prolific,2026-11-30,2026-12-01,446,LV,Rubio,28,https://www.prolific.com/polling/tracker-2028-republican-primary,wikipedia
+2028-R,Prolific,2026-11-30,2026-12-01,446,LV,Vance,27,https://www.prolific.com/polling/tracker-2028-republican-primary,wikipedia
+2028-R,Prolific,2026-11-30,2026-12-01,446,LV,DeSantis,11,https://www.prolific.com/polling/tracker-2028-republican-primary,wikipedia
+2028-R,Prolific,2026-11-30,2026-12-01,446,LV,Trump Jr.,11,https://www.prolific.com/polling/tracker-2028-republican-primary,wikipedia
+2028-R,Prolific,2026-11-30,2026-12-01,446,LV,Kennedy,3,https://www.prolific.com/polling/tracker-2028-republican-primary,wikipedia
+2028-R,Prolific,2026-11-30,2026-12-01,446,LV,Cruz,2,https://www.prolific.com/polling/tracker-2028-republican-primary,wikipedia
+2028-R,Zogby Analytics,2026-12-01,2026-12-02,401,LV,Vance,45,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-R,Zogby Analytics,2026-12-01,2026-12-02,401,LV,Rubio,21,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-R,Zogby Analytics,2026-12-01,2026-12-02,401,LV,DeSantis,6,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-R,Zogby Analytics,2026-12-01,2026-12-02,401,LV,Kennedy,6,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-R,Zogby Analytics,2026-12-01,2026-12-02,401,LV,Cruz,4,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
