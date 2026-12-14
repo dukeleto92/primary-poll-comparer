@@ -17462,15 +17462,16 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-D,Echelon Insights,2026-11-12,2026-11-16,531,LV,Pritzker,3,https://echeloninsights.com/insights/november-2026-verified-voter-omnibus,wikipedia
 2028-D,Echelon Insights,2026-11-12,2026-11-16,531,LV,Beshear,2,https://echeloninsights.com/insights/november-2026-verified-voter-omnibus,wikipedia
 2028-D,Echelon Insights,2026-11-12,2026-11-16,531,LV,Booker,2,https://echeloninsights.com/insights/november-2026-verified-voter-omnibus,wikipedia
-2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Ossoff,17,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
-2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Harris,15.5,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
-2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Ocasio-Cortez,15,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
-2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Buttigieg,13.8,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
-2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Newsom,11.3,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
-2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Beshear,6.5,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
-2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Kelly,4.2,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
-2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Pritzker,3.4,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
-2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Shapiro,2.6,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
+2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Ossoff,16.5,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
+2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Ocasio-Cortez,12.1,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
+2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Newsom,8.4,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
+2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Harris,6.1,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
+2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Buttigieg,6,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
+2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Beshear,4,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
+2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Kelly,2.6,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
+2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Shapiro,2,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
+2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Pritzker,1.2,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
+2028-D,Emerson College,2026-11-14,2026-11-16,499,RV,Booker,0.6,https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/,wikipedia
 2028-D,HarrisX,2026-11-20,2026-11-23,2150,RV,Harris,34,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,votehub
 2028-D,HarrisX,2026-11-20,2026-11-23,2150,RV,Newsom,20,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,votehub
 2028-D,HarrisX,2026-11-20,2026-11-23,2150,RV,Ocasio-Cortez,11,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf,votehub
@@ -17516,6 +17517,15 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-D,Zogby Analytics,2026-12-01,2026-12-02,492,LV,Kelly,5.9,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
 2028-D,Zogby Analytics,2026-12-01,2026-12-02,492,LV,Booker,3.4,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
 2028-D,Zogby Analytics,2026-12-01,2026-12-02,492,LV,Beshear,0.8,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-D,NBC News,2026-11-16,2026-12-07,4138,A,Harris,22,,wikipedia
+2028-D,NBC News,2026-11-16,2026-12-07,4138,A,Ossoff,12,,wikipedia
+2028-D,NBC News,2026-11-16,2026-12-07,4138,A,Ocasio-Cortez,11,,wikipedia
+2028-D,NBC News,2026-11-16,2026-12-07,4138,A,Buttigieg,10,,wikipedia
+2028-D,NBC News,2026-11-16,2026-12-07,4138,A,Newsom,10,,wikipedia
+2028-D,NBC News,2026-11-16,2026-12-07,4138,A,Kelly,7,,wikipedia
+2028-D,NBC News,2026-11-16,2026-12-07,4138,A,Beshear,3,,wikipedia
+2028-D,NBC News,2026-11-16,2026-12-07,4138,A,Shapiro,3,,wikipedia
+2028-D,NBC News,2026-11-16,2026-12-07,4138,A,Pritzker,2,,wikipedia
 2028-R,Echelon Insights,2024-01-16,2024-01-18,832,RV,DeSantis,27,https://x.com/Politics_Polls/status/1749632663122505993?s=20,wikipedia
 2028-R,Echelon Insights,2024-01-16,2024-01-18,832,RV,Haley,19,https://x.com/Politics_Polls/status/1749632663122505993?s=20,wikipedia
 2028-R,Echelon Insights,2024-01-16,2024-01-18,832,RV,Ramaswamy,18,https://x.com/Politics_Polls/status/1749632663122505993?s=20,wikipedia
@@ -18251,6 +18261,12 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-R,Zogby,2026-07-01,2026-07-04,375,LV,DeSantis,13,https://zogbyanalytics.com/images/ZA070626/Crosstabs%20Zogby%20Likely%20Voters%20070626%20Primaries.pdf,wikipedia
 2028-R,Zogby,2026-07-01,2026-07-04,375,LV,Rubio,13,https://zogbyanalytics.com/images/ZA070626/Crosstabs%20Zogby%20Likely%20Voters%20070626%20Primaries.pdf,wikipedia
 2028-R,Zogby,2026-07-01,2026-07-04,375,LV,Cruz,5,https://zogbyanalytics.com/images/ZA070626/Crosstabs%20Zogby%20Likely%20Voters%20070626%20Primaries.pdf,wikipedia
+2028-R,Manhattan Institute,2026-07-01,2026-07-06,1121,LV,Vance,37,,wikipedia
+2028-R,Manhattan Institute,2026-07-01,2026-07-06,1121,LV,Rubio,20,,wikipedia
+2028-R,Manhattan Institute,2026-07-01,2026-07-06,1121,LV,Trump Jr.,9,,wikipedia
+2028-R,Manhattan Institute,2026-07-01,2026-07-06,1121,LV,DeSantis,7,,wikipedia
+2028-R,Manhattan Institute,2026-07-01,2026-07-06,1121,LV,Haley,1,,wikipedia
+2028-R,Manhattan Institute,2026-07-01,2026-07-06,1121,LV,Ramaswamy,1,,wikipedia
 2028-R,Quantus Insights,2026-07-03,2026-07-07,480,LV,Vance,42,https://quantusinsights.org/f/trump-approval-and-wrong-track-majority-gives-democrats-2026-edge,wikipedia
 2028-R,Quantus Insights,2026-07-03,2026-07-07,480,LV,Rubio,26,https://quantusinsights.org/f/trump-approval-and-wrong-track-majority-gives-democrats-2026-edge,wikipedia
 2028-R,Quantus Insights,2026-07-03,2026-07-07,480,LV,DeSantis,9,https://quantusinsights.org/f/trump-approval-and-wrong-track-majority-gives-democrats-2026-edge,wikipedia
@@ -18455,3 +18471,7 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-R,Zogby Analytics,2026-12-01,2026-12-02,401,LV,DeSantis,6,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
 2028-R,Zogby Analytics,2026-12-01,2026-12-02,401,LV,Kennedy,6,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
 2028-R,Zogby Analytics,2026-12-01,2026-12-02,401,LV,Cruz,4,https://johnzogbystrategies.com/vance-and-harris-dominate-the-2028-presidential-playing-field-today-according-to-new-john-zogby-strategies-poll-president-trumps-approval-rating-at-42,wikipedia
+2028-R,NBC News,2026-11-16,2026-12-07,3465,RV,Rubio,23,https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282,wikipedia
+2028-R,NBC News,2026-11-16,2026-12-07,3465,RV,Vance,20,https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282,wikipedia
+2028-R,NBC News,2026-11-16,2026-12-07,3465,RV,DeSantis,6,https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282,wikipedia
+2028-R,NBC News,2026-11-16,2026-12-07,3465,RV,Cruz,1,https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282,wikipedia
