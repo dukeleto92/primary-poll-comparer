@@ -17497,6 +17497,16 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-D,Manhattan Institute,2026-11-19,2026-11-23,840,RV,Pritzker,2,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
 2028-D,Manhattan Institute,2026-11-19,2026-11-23,840,RV,Beshear,1,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
 2028-D,Manhattan Institute,2026-11-19,2026-11-23,840,RV,Shapiro,1,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-D,Yale Youth Poll,2026-11-10,2026-11-24,2027,RV,Buttigieg,15.8,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-D,Yale Youth Poll,2026-11-10,2026-11-24,2027,RV,Harris,13.9,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-D,Yale Youth Poll,2026-11-10,2026-11-24,2027,RV,Ocasio-Cortez,11.4,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-D,Yale Youth Poll,2026-11-10,2026-11-24,2027,RV,Ossoff,11,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-D,Yale Youth Poll,2026-11-10,2026-11-24,2027,RV,Newsom,8.2,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-D,Yale Youth Poll,2026-11-10,2026-11-24,2027,RV,Kelly,6.7,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-D,Yale Youth Poll,2026-11-10,2026-11-24,2027,RV,Shapiro,2.7,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-D,Yale Youth Poll,2026-11-10,2026-11-24,2027,RV,Booker,2.4,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-D,Yale Youth Poll,2026-11-10,2026-11-24,2027,RV,Beshear,2.2,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-D,Yale Youth Poll,2026-11-10,2026-11-24,2027,RV,Pritzker,1.9,https://youthpoll.yale.edu/fall-2026-results,wikipedia
 2028-D,Prolific,2026-11-30,2026-12-01,640,RV,Harris,19.5,https://www.prolific.com/polling/tracker-president-trump-approval,wikipedia
 2028-D,Prolific,2026-11-30,2026-12-01,640,RV,Ossoff,12.7,https://www.prolific.com/polling/tracker-president-trump-approval,wikipedia
 2028-D,Prolific,2026-11-30,2026-12-01,640,RV,Newsom,11.4,https://www.prolific.com/polling/tracker-president-trump-approval,wikipedia
@@ -18459,6 +18469,13 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-R,Manhattan Institute,2026-11-19,2026-11-23,1518,RV,Trump Jr.,2,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
 2028-R,Manhattan Institute,2026-11-19,2026-11-23,1518,RV,Cruz,1,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
 2028-R,Manhattan Institute,2026-11-19,2026-11-23,1518,RV,Kennedy,1,https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms,wikipedia
+2028-R,Yale Youth Poll,2026-11-10,2026-11-24,1087,RV,Rubio,28.1,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-R,Yale Youth Poll,2026-11-10,2026-11-24,1087,RV,Vance,25.8,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-R,Yale Youth Poll,2026-11-10,2026-11-24,1087,RV,DeSantis,15.3,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-R,Yale Youth Poll,2026-11-10,2026-11-24,1087,RV,Trump Jr.,4,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-R,Yale Youth Poll,2026-11-10,2026-11-24,1087,RV,Kennedy,3.6,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-R,Yale Youth Poll,2026-11-10,2026-11-24,1087,RV,Haley,3.5,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-R,Yale Youth Poll,2026-11-10,2026-11-24,1087,RV,Cruz,2.1,https://youthpoll.yale.edu/fall-2026-results,wikipedia
 2028-R,Prolific,2026-11-30,2026-12-01,446,LV,Rubio,28,https://www.prolific.com/polling/tracker-2028-republican-primary,wikipedia
 2028-R,Prolific,2026-11-30,2026-12-01,446,LV,Vance,27,https://www.prolific.com/polling/tracker-2028-republican-primary,wikipedia
 2028-R,Prolific,2026-11-30,2026-12-01,446,LV,DeSantis,11,https://www.prolific.com/polling/tracker-2028-republican-primary,wikipedia
