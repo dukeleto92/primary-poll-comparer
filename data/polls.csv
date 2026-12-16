@@ -17535,6 +17535,25 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-D,NBC News/SurveyMonkey,2026-11-16,2026-12-07,4138,A,Beshear,3,https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282,wikipedia
 2028-D,NBC News/SurveyMonkey,2026-11-16,2026-12-07,4138,A,Shapiro,3,https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282,wikipedia
 2028-D,NBC News/SurveyMonkey,2026-11-16,2026-12-07,4138,A,Pritzker,2,https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282,wikipedia
+2028-D,The Washington Post/Ipsos,2026-12-04,2026-12-08,965,RV,Buttigieg,9,https://www.washingtonpost.com/documents/f64ee61e-dce7-4c26-9ff1-b34b0820d6ac.pdf,wikipedia
+2028-D,The Washington Post/Ipsos,2026-12-04,2026-12-08,965,RV,Harris,9,https://www.washingtonpost.com/documents/f64ee61e-dce7-4c26-9ff1-b34b0820d6ac.pdf,wikipedia
+2028-D,The Washington Post/Ipsos,2026-12-04,2026-12-08,965,RV,Ocasio-Cortez,8,https://www.washingtonpost.com/documents/f64ee61e-dce7-4c26-9ff1-b34b0820d6ac.pdf,wikipedia
+2028-D,The Washington Post/Ipsos,2026-12-04,2026-12-08,965,RV,Newsom,7,https://www.washingtonpost.com/documents/f64ee61e-dce7-4c26-9ff1-b34b0820d6ac.pdf,wikipedia
+2028-D,The Washington Post/Ipsos,2026-12-04,2026-12-08,965,RV,Ossoff,7,https://www.washingtonpost.com/documents/f64ee61e-dce7-4c26-9ff1-b34b0820d6ac.pdf,wikipedia
+2028-D,The Washington Post/Ipsos,2026-12-04,2026-12-08,965,RV,Kelly,6,https://www.washingtonpost.com/documents/f64ee61e-dce7-4c26-9ff1-b34b0820d6ac.pdf,wikipedia
+2028-D,The Washington Post/Ipsos,2026-12-04,2026-12-08,965,RV,Shapiro,3,https://www.washingtonpost.com/documents/f64ee61e-dce7-4c26-9ff1-b34b0820d6ac.pdf,wikipedia
+2028-D,The Washington Post/Ipsos,2026-12-04,2026-12-08,965,RV,Beshear,2,https://www.washingtonpost.com/documents/f64ee61e-dce7-4c26-9ff1-b34b0820d6ac.pdf,wikipedia
+2028-D,The Washington Post/Ipsos,2026-12-04,2026-12-08,965,RV,Pritzker,2,https://www.washingtonpost.com/documents/f64ee61e-dce7-4c26-9ff1-b34b0820d6ac.pdf,wikipedia
+2028-D,The Washington Post/Ipsos,2026-12-04,2026-12-08,965,RV,Booker,1,https://www.washingtonpost.com/documents/f64ee61e-dce7-4c26-9ff1-b34b0820d6ac.pdf,wikipedia
+2028-D,Echelon Insights,2026-12-10,2026-12-14,514,LV,Harris,21,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
+2028-D,Echelon Insights,2026-12-10,2026-12-14,514,LV,Newsom,16,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
+2028-D,Echelon Insights,2026-12-10,2026-12-14,514,LV,Buttigieg,14,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
+2028-D,Echelon Insights,2026-12-10,2026-12-14,514,LV,Ossoff,9,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
+2028-D,Echelon Insights,2026-12-10,2026-12-14,514,LV,Kelly,6,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
+2028-D,Echelon Insights,2026-12-10,2026-12-14,514,LV,Booker,4,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
+2028-D,Echelon Insights,2026-12-10,2026-12-14,514,LV,Shapiro,4,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
+2028-D,Echelon Insights,2026-12-10,2026-12-14,514,LV,Beshear,3,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
+2028-D,Echelon Insights,2026-12-10,2026-12-14,514,LV,Pritzker,3,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
 2028-R,Echelon Insights,2024-01-16,2024-01-18,832,RV,DeSantis,27,https://x.com/Politics_Polls/status/1749632663122505993?s=20,wikipedia
 2028-R,Echelon Insights,2024-01-16,2024-01-18,832,RV,Haley,19,https://x.com/Politics_Polls/status/1749632663122505993?s=20,wikipedia
 2028-R,Echelon Insights,2024-01-16,2024-01-18,832,RV,Ramaswamy,18,https://x.com/Politics_Polls/status/1749632663122505993?s=20,wikipedia
@@ -18491,3 +18510,8 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-R,NBC News/SurveyMonkey,2026-11-16,2026-12-07,3465,RV,Vance,20,https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282,wikipedia
 2028-R,NBC News/SurveyMonkey,2026-11-16,2026-12-07,3465,RV,DeSantis,6,https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282,wikipedia
 2028-R,NBC News/SurveyMonkey,2026-11-16,2026-12-07,3465,RV,Cruz,1,https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282,wikipedia
+2028-R,Echelon Insights,2026-12-10,2026-12-14,398,LV,Vance,34,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
+2028-R,Echelon Insights,2026-12-10,2026-12-14,398,LV,Rubio,31,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
+2028-R,Echelon Insights,2026-12-10,2026-12-14,398,LV,DeSantis,12,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
+2028-R,Echelon Insights,2026-12-10,2026-12-14,398,LV,Cruz,2,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
+2028-R,Echelon Insights,2026-12-10,2026-12-14,398,LV,Kennedy,2,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
