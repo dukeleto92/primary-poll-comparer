@@ -17302,6 +17302,16 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-D,Yale Youth Poll,2026-11-10,2026-11-24,2027,RV,Booker,2.4,https://youthpoll.yale.edu/fall-2026-results,wikipedia
 2028-D,Yale Youth Poll,2026-11-10,2026-11-24,2027,RV,Beshear,2.2,https://youthpoll.yale.edu/fall-2026-results,wikipedia
 2028-D,Yale Youth Poll,2026-11-10,2026-11-24,2027,RV,Pritzker,1.9,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-D,I&I/TIPP,2026-11-23,2026-11-25,633,RV,Harris,23,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-D,I&I/TIPP,2026-11-23,2026-11-25,633,RV,Newsom,12,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-D,I&I/TIPP,2026-11-23,2026-11-25,633,RV,Buttigieg,11,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-D,I&I/TIPP,2026-11-23,2026-11-25,633,RV,Ocasio-Cortez,9,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-D,I&I/TIPP,2026-11-23,2026-11-25,633,RV,Ossoff,8,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-D,I&I/TIPP,2026-11-23,2026-11-25,633,RV,Kelly,7,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-D,I&I/TIPP,2026-11-23,2026-11-25,633,RV,Booker,4,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-D,I&I/TIPP,2026-11-23,2026-11-25,633,RV,Shapiro,4,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-D,I&I/TIPP,2026-11-23,2026-11-25,633,RV,Beshear,3,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-D,I&I/TIPP,2026-11-23,2026-11-25,633,RV,Pritzker,3,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
 2028-D,Prolific,2026-11-30,2026-12-01,640,RV,Harris,19.5,https://www.prolific.com/polling/tracker-president-trump-approval,wikipedia
 2028-D,Prolific,2026-11-30,2026-12-01,640,RV,Ossoff,12.7,https://www.prolific.com/polling/tracker-president-trump-approval,wikipedia
 2028-D,Prolific,2026-11-30,2026-12-01,640,RV,Newsom,11.4,https://www.prolific.com/polling/tracker-president-trump-approval,wikipedia
@@ -18057,6 +18067,12 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-R,Yale Youth Poll,2026-11-10,2026-11-24,1087,RV,Kennedy,3.6,https://youthpoll.yale.edu/fall-2026-results,wikipedia
 2028-R,Yale Youth Poll,2026-11-10,2026-11-24,1087,RV,Haley,3.5,https://youthpoll.yale.edu/fall-2026-results,wikipedia
 2028-R,Yale Youth Poll,2026-11-10,2026-11-24,1087,RV,Cruz,2.1,https://youthpoll.yale.edu/fall-2026-results,wikipedia
+2028-R,I&I/TIPP,2026-11-23,2026-11-25,531,RV,Vance,26,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-R,I&I/TIPP,2026-11-23,2026-11-25,531,RV,Rubio,23,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-R,I&I/TIPP,2026-11-23,2026-11-25,531,RV,Trump Jr.,20,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-R,I&I/TIPP,2026-11-23,2026-11-25,531,RV,DeSantis,10,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-R,I&I/TIPP,2026-11-23,2026-11-25,531,RV,Cruz,2,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
+2028-R,I&I/TIPP,2026-11-23,2026-11-25,531,RV,Kennedy,2,https://issuesinsights.com/2026/12/28/vance-and-harris-lead-in-two-party-28-presidential-race-could-there-be-a-third-trump-term-ii-tipp-poll/,wikipedia
 2028-R,Prolific,2026-11-30,2026-12-01,446,LV,Rubio,28,https://www.prolific.com/polling/tracker-2028-republican-primary,wikipedia
 2028-R,Prolific,2026-11-30,2026-12-01,446,LV,Vance,27,https://www.prolific.com/polling/tracker-2028-republican-primary,wikipedia
 2028-R,Prolific,2026-11-30,2026-12-01,446,LV,DeSantis,11,https://www.prolific.com/polling/tracker-2028-republican-primary,wikipedia
@@ -18088,3 +18104,8 @@ race,pollster,start,end,sample,population,candidate,pct,source_url,via
 2028-R,Echelon Insights,2026-12-10,2026-12-14,398,LV,DeSantis,12,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
 2028-R,Echelon Insights,2026-12-10,2026-12-14,398,LV,Cruz,2,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
 2028-R,Echelon Insights,2026-12-10,2026-12-14,398,LV,Kennedy,2,https://echeloninsights.com/insights/december-2026-verified-voter-omnibus,wikipedia
+2028-R,Wall Street Journal/J.L. Partners,2026-12-18,2026-12-21,502,LV,Vance,37,https://jlpartners.com/2028-primary-voters-polling-dec-26,wikipedia
+2028-R,Wall Street Journal/J.L. Partners,2026-12-18,2026-12-21,502,LV,Rubio,26,https://jlpartners.com/2028-primary-voters-polling-dec-26,wikipedia
+2028-R,Wall Street Journal/J.L. Partners,2026-12-18,2026-12-21,502,LV,DeSantis,7,https://jlpartners.com/2028-primary-voters-polling-dec-26,wikipedia
+2028-R,Wall Street Journal/J.L. Partners,2026-12-18,2026-12-21,502,LV,Kennedy,7,https://jlpartners.com/2028-primary-voters-polling-dec-26,wikipedia
+2028-R,Wall Street Journal/J.L. Partners,2026-12-18,2026-12-21,502,LV,Cruz,3,https://jlpartners.com/2028-primary-voters-polling-dec-26,wikipedia
